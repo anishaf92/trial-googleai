@@ -25,9 +25,95 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="/src/styles/main.css" />
   </head>
-  <body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <div class="app-shell">
+      <!-- Shared Top Navigation & Role-Selector Bar -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <div class="header-brand-row">
+            <button
+              type="button"
+              id="brand-home-btn"
+              class="brand-button"
+              data-route-target="home"
+            >
+              <span class="brand-mark">
+                <span class="material-symbols-outlined icon-24" aria-hidden="true">texture</span>
+              </span>
+              <span class="brand-text">
+                <span class="brand-title">VastraSetu</span>
+                <span class="brand-subtitle">Direct Handloom Ecosystem</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              id="mobile-bag-btn"
+              class="btn btn-primary mobile-bag-btn"
+              hidden
+            >
+              <span class="material-symbols-outlined icon-18" aria-hidden="true">shopping_bag</span>
+              <span class="tabular-nums" id="mobile-bag-label">Bag (0)</span>
+            </button>
+          </div>
+
+          <nav aria-label="Role Selector" class="role-nav">
+            <button
+              type="button"
+              class="role-btn role-btn-buyer"
+              data-route-target="marketplace"
+              id="nav-btn-marketplace"
+            >
+              <span class="material-symbols-outlined icon-20" aria-hidden="true">storefront</span>
+              <span id="nav-buyer-label">Shop Sarees (Buyer)</span>
+            </button>
+
+            <button
+              type="button"
+              class="role-btn role-btn-weaver"
+              data-route-target="weaver"
+              id="nav-btn-weaver"
+            >
+              <span class="material-symbols-outlined icon-20" aria-hidden="true">grid_view</span>
+              <span>Weaver Dashboard</span>
+            </button>
+
+            <button
+              type="button"
+              class="role-btn role-btn-tech"
+              data-route-target="technician"
+              id="nav-btn-technician"
+            >
+              <span class="material-symbols-outlined icon-20" aria-hidden="true">build</span>
+              <span id="nav-tech-label">Join as Technician</span>
+            </button>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Active View Mount -->
+      <main id="app-view" class="app-main" aria-live="polite"></main>
+
+      <!-- Shared Footer -->
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span class="footer-copy">VastraSetu • Empowering Handloom Clusters Across India</span>
+          <div class="footer-actions">
+            <span class="footer-helpline tabular-nums">Weaver Helpline: 1800-425-LOOM</span>
+            <button type="button" id="reset-demo-btn" class="link-btn">Reset Demo Data</button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Weave Inspector Modal Root -->
+    <div id="weave-modal-root"></div>
+
+    <!-- Direct Saree Bag Drawer Root -->
+    <div id="bag-drawer-root"></div>
+
+    <script type="module" src="/src/js/app.js"></script>
   </body>
 </html>

@@ -1,18 +1,10 @@
-import type {
-  DirectOrder,
-  LoomSosTicket,
-  SareeProduct,
-  YarnBundle,
-  YarnOrder,
-} from '../types/ecosystem';
-
 export const HERO_SAREE_IMAGE =
   'https://lh3.googleusercontent.com/aida/ALJJyrAlvXsQyY2LkQe5omM5wgjGt3j0TYRB6Q3B87nZqSJBWrx11Jbca3CpfPwJYDRdMnbbgM-ZjzHJTz7jdK3_CGYtj97wK1S4J38Fkgx4w_MKEtwFNgFmmm2k-_E-sEkxhViNyi9aqiJmXgVPKHOlfiQMNnht1QcC9dCQm9P1d2KzMuKQaXTmg2_vvxw5qbhVtFweier572yvdaCOcSOqkKwr_BBaUqgrtpe92ksDHN6nl2MbG6leRhuhLVah63C1';
 
 export const WEAVER_AVATAR_LAKSHMI =
   'https://lh3.googleusercontent.com/aida/ALJJyrCUdOOJtQ_bbGBhXEuHG_CUq8scGZ4PMzmp8DGVShulduXLLBtjevc4MR8GnnHQsofwptbABjG1su2-JEkAd4t1DYc_uSRDftXPe0oQKbJmOLaSay3gkcvPILxn8S3bOefSI_9qOs1hKNkgJ4mfY3SHLg7GwvGITpyrW2sVfAMWSPq26Vd9ies3Vy_ImZeqk6qPXvSotdm0XuTvfuy-m1gQcCORN8-Xlc96piulEtao8ktnBpgZ5n_TqWLzK5qzJA';
 
-export const INITIAL_SAREES: SareeProduct[] = [
+export const INITIAL_SAREES = [
   {
     id: 'saree-kanjeevaram-01',
     title: 'Kanjeevaram Temple Zari Silk',
@@ -129,7 +121,7 @@ export const INITIAL_SAREES: SareeProduct[] = [
   },
 ];
 
-export const INITIAL_YARN_BUNDLES: YarnBundle[] = [
+export const INITIAL_YARN_BUNDLES = [
   {
     id: 'yarn-pavu-01',
     name: 'Pavu Warp Filature Silk (20/22D)',
@@ -172,7 +164,7 @@ export const INITIAL_YARN_BUNDLES: YarnBundle[] = [
   },
 ];
 
-export const INITIAL_YARN_ORDERS: YarnOrder[] = [
+export const INITIAL_YARN_ORDERS = [
   {
     id: 'yo-101',
     bundleId: 'yarn-pavu-01',
@@ -183,7 +175,7 @@ export const INITIAL_YARN_ORDERS: YarnOrder[] = [
   },
 ];
 
-export const INITIAL_DIRECT_ORDERS: DirectOrder[] = [
+export const INITIAL_DIRECT_ORDERS = [
   {
     id: 'ord-901',
     orderNumber: 'VS-2026-4812',
@@ -209,7 +201,7 @@ export const INITIAL_DIRECT_ORDERS: DirectOrder[] = [
   },
 ];
 
-export const INITIAL_SOS_TICKETS: LoomSosTicket[] = [
+export const INITIAL_SOS_TICKETS = [
   {
     id: 'sos-201',
     ticketCode: 'SOS-441',
