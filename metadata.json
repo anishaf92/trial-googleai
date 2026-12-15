@@ -1,0 +1,6 @@
+{
+  "name": "VastraSetu",
+  "description": "Direct-to-consumer handloom saree marketplace, weaver yarn and Loom SOS hub, and local technician partner network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
